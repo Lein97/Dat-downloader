@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
+	<header>
+		<id>250</id>
+		<name>Amstrad - CPC (Misc) (Aftermarket)</name>
+		<description>Amstrad - CPC (Misc) (Aftermarket)</description>
+		<version>20261102-134000</version>
+		<author>Arctic Circle System, FakeShemp, MeguCocoa, SonGoku</author>
+		<homepage>No-Intro</homepage>
+		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
+		<clrmamepro forcenodump="required"/>
+	</header>
+	<game name="Nanako Descends to Hell (World) (Chronicles of Nanako) (Aftermarket) (Unl)" id="0009">
+		<category>Games</category>
+		<description>Nanako Descends to Hell (World) (Chronicles of Nanako) (Aftermarket) (Unl)</description>
+		<rom name="Nanako Descends to Hell (World) (Chronicles of Nanako) (Aftermarket) (Unl).dsk" size="194816" crc="6c2cdcea" md5="708cfecfee216f64a029bf7ba8ea15a5" sha1="125fcbe6bfa1f40d57256540b61e93942145faf0" sha256="f1b007940c37f5645f50423c17e1c601dcb687f5e3c92e703f8b6906bd396ab3"/>
+	</game>
+	<game name="Nanako Descends to Hell (World) (Aftermarket) (Unl)" id="0011">
+		<description>Nanako Descends to Hell (World) (Aftermarket) (Unl)</description>
+		<rom name="Nanako Descends to Hell (World) (Aftermarket) (Unl).dsk" size="194816" crc="bcdc6701" md5="4c08ba16ebc126533babcd45f466bfdd" sha1="ce8c7e872abc9dfb306997f0ed688118f238e44c" sha256="636727839ab7d9dd6be518922ba6693905fd5e065d6768c7cd3f7822a44340dc"/>
+	</game>
+	<game name="Nanako in Classic Japanese Monster Castle (World) (Chronicles of Nanako) (Aftermarket) (Unl)" id="0010">
+		<description>Nanako in Classic Japanese Monster Castle (World) (Chronicles of Nanako) (Aftermarket) (Unl)</description>
+		<rom name="Nanako in Classic Japanese Monster Castle (World) (Chronicles of Nanako) (Aftermarket) (Unl).dsk" size="194816" crc="c9b3655a" md5="bb27373dacc9cb70261bd4c240a39f94" sha1="fe8037c8c4ded6f2f1aca743ce86306815209ad2" sha256="c1bf3dec58cdb843376c4baa97057c4c3e232aeba6ec2bc154dff1b105b3d77b"/>
+	</game>
+	<game name="Nanako in Classic Japanese Monster Castle (World) (v2.0) (Aftermarket) (Unl)" id="0012">
+		<description>Nanako in Classic Japanese Monster Castle (World) (v2.0) (Aftermarket) (Unl)</description>
+		<rom name="Nanako in Classic Japanese Monster Castle (World) (v2.0) (Aftermarket) (Unl).dsk" size="194816" crc="59e95727" md5="41ec9bbaf91883fa0e823517825cb35a" sha1="52a4b6df0730137746bc2dcd173e0214b92d10dd" sha256="711d5b6333c5f9ff0dbd9f5adbb2c9c93d176e467a026afa9930a56fee5e9fda"/>
+	</game>
+</datafile>

@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<datafile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://datomatic.no-intro.org/stuff https://datomatic.no-intro.org/stuff/schema_nointro_datfile_v4.xsd">
+	<header>
+		<id>80</id>
+		<name>LeapFrog - Leapster Learning Game System (SDK)</name>
+		<description>LeapFrog - Leapster Learning Game System (SDK)</description>
+		<version>20261128-100206</version>
+		<author>1988reload, C. V. Reynolds, Connie, FakeShemp, nnssxx, relax, SonGoku, TeamEurope, xuom2</author>
+		<homepage>No-Intro</homepage>
+		<url>https://www.no-intro.org</url>
+		<tos>https://datomatic.no-intro.org/terms.html</tos>
+		<piracy>Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.</piracy>
+		<clrmamepro forcenodump="required"/>
+	</header>
+	<game name="Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28)" id="0150" cloneofid="0031">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28)</description>
+		<rom name="Batman, The - Multiply, Divide and Conquer (USA) (Beta) (2006-11-28).lbk" size="8388680" crc="e5595240" md5="bd73b02193303a589719a104c695e362" sha1="706c872f62f36aeb0571214aa11d47bf1c0ede3c" sha256="f5b4796ce2bea2231a380f3a058142dfcb55ddabd61c5d07847d5d854ae6a555" date="2006-11-28 15:33:18" serial="152-10859"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)" id="0038">
+		<category>Games</category>
+		<description>Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (L-MAX Enhanced).lbk" size="8388680" crc="95d8dec2" md5="3ff45a6dad3f004d723877f64a1067f5" sha1="18ce38acfbb570b95138b7f1637342f6044063d0" sha256="e87c8ffdb01b04661d9e6cb656ba614ab2d8c1a2b5e593aa14931ae66a5dd49b" serial="152-11140"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.15) (Beta) (L-MAX Enhanced)" id="0130" cloneofid="0038">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.15) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.15) (Beta) (L-MAX Enhanced).lbk" size="8388680" crc="467c3495" md5="d30f77c78d08859239a353f513429ba8" sha1="02098e63fd9757636915d1c04f1269a7f230deea" sha256="9653a5a049b594206557b0bc530d2393b0ee6fbc37889e44676cd00c0244dfa2" date="2005-06-08 20:28:24" serial="152-11140"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.14) (Beta) (L-MAX Enhanced)" id="0131" cloneofid="0038">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.14) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.14) (Beta) (L-MAX Enhanced).lbk" size="8388680" crc="1220d782" md5="bbddce25fd920ad7f1d39500c76a7255" sha1="9577c09d675e96f2d94173d117000595f05e5d45" sha256="20e591117ee0d49c0218f9d6402ecda0349038f9ca47292d2e5f52353693a914" date="2005-06-08 08:25:37" serial="152-11140"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.13) (Beta) (L-MAX Enhanced)" id="0132" cloneofid="0038">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.13) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.13) (Beta) (L-MAX Enhanced).lbk" size="8388680" crc="859e6e32" md5="dbd8ff47202cffe02b5b373538fef453" sha1="5d6bb0db488ef59a17cd58a1a390b53d6a2dd610" sha256="44216143358a630ffba0503e42b1b2de1e30967e6c9c6a2bb51678b7cf33e85d" date="2005-06-07 08:19:20" serial="152-11140"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.12) (Beta) (L-MAX Enhanced)" id="0141" cloneofid="0038">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.12) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.12) (Beta) (L-MAX Enhanced).lbk" size="8388680" crc="7a3c37ed" md5="f28f2bc450da89f66e8f6c3df917fff3" sha1="7aee157b0927ff7a1858b42ad0229f1aa7ad60a5" sha256="8955cdaeb664a4139ed4da1d29333fc0f27a96451a0a72e22982285833f6d564" date="2005-06-06 10:45:00" serial="152-11140"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.11) (Beta) (L-MAX Enhanced)" id="0142" cloneofid="0038">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.11) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.11) (Beta) (L-MAX Enhanced).lbk" size="8388680" crc="8cf93fb2" md5="c794b815a3b044c299aa939f64edaf11" sha1="efe07a2af1c0a51abea997347520069e0966a835" sha256="e51a71972366ade82b2d8f2e6989ec269b6c22928f46f3b9da5b25c8fca64547" date="2005-06-03 08:59:52" serial="152-11140"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.10) (Beta) (L-MAX Enhanced)" id="0147" cloneofid="0038">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.10) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.10) (Beta) (L-MAX Enhanced).lbk" size="8388680" crc="43cff858" md5="6c04524b5f2c6605bb9e9a74b9385525" sha1="110199eae81f6df8d6ed138fdd7e5d90b80b4d61" sha256="f3d850a37419bd0a9ca6adb84bed0deec749533db73b7e0626fc5ac0edc3b7b9" date="2005-06-02 09:58:33" serial="152-11140"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.9) (Beta) (L-MAX Enhanced)" id="0148" cloneofid="0038">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.9) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.9) (Beta) (L-MAX Enhanced).lbk" size="8388680" crc="85a66c48" md5="fb7fd343894066ee67edeb994df32713" sha1="a4ce4e1825676d34eeeb37069fc1b7144eb534ea" sha256="d6a3e36d56dd0b0e9750d636de69e226722f5b79ba3fe53729778dc8e9ebb2f2" date="2005-06-01 08:04:02" serial="152-11140"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.8) (Beta) (L-MAX Enhanced)" id="0149" cloneofid="0038">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.8) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.8) (Beta) (L-MAX Enhanced).lbk" size="8388680" crc="1b794991" md5="1761d3093f5184ed27fa609c7af08666" sha1="8c463b7f5ef94a359048378109e3225e273a9c94" sha256="00b2b7c0c631f01e4ccb0952f359023e73f5bee8e399e1c9c6ffd7d9c27a5223" date="2005-05-30 08:19:31" serial="152-11140"/>
+	</game>
+	<game name="Numbers on the Run - Counting on Zero (USA) (v1.7) (Beta) (L-MAX Enhanced)" id="0151" cloneofid="0038">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Numbers on the Run - Counting on Zero (USA) (v1.7) (Beta) (L-MAX Enhanced)</description>
+		<rom name="Numbers on the Run - Counting on Zero (USA) (v1.7) (Beta) (L-MAX Enhanced).lbk" size="8177688" crc="1821443c" md5="6e4001a63918c23d4a3437c2a759542a" sha1="5ad8246176c810d86bf4cb0b574e76b8048ac7bb" sha256="084947e5b494014851cd62b782768c9a29f0d2c040d62d72e5b75f0893d3f285" date="2005-05-27 13:58:28" serial="152-11140"/>
+	</game>
+</datafile>
